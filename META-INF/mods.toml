@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="nexusbridge"
+version="1.0.0"
+displayName="NEXUS Bridge"
+description='''Localhost control bridge for NEXUS AI.'''
